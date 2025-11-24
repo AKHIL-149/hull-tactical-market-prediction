@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files (optional - uncomment if models are too large)
+# models/*.pkl
+
+# Data files (optional - uncomment if sharing without data)
+# *.csv
+# *.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Submissions
+submissions/*.parquet
+src/submission.parquet
+src/result.json
+
+# Visualizations (generated files)
+*.png
